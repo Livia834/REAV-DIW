@@ -1,0 +1,16 @@
+{
+  "name": "arquivosauxiliares",
+  "version": "1.0.0",
+  "description": "Aplicação web para o amigo secreto da turma, feita com **HTML, CSS, JavaScript, Bootstrap 5** e **JSON Server**. O usuário cadastra e remove participantes, realiza o sorteio e cada pessoa revela quem tirou. Cada tela é um arquivo `.html` e os dados (participantes e resultado do sorteio) ficam gravados no arquivo `db.json` pelo JSON Server.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}

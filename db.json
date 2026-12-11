@@ -1,0 +1,17 @@
+{
+  "status": {
+    "api": "online",
+    "aplicacao": "Amigo Secreto DIW 2026"
+  },
+  "participantes": [
+    {"id": 1, "nome": "João Paulo", "sugestao": "Gorro de Papai Noel"},
+    {"id": 2, "nome": "Ana Clara", "sugestao": "Livro de Bootstrap"},
+    {"id": 3, "nome": "Bruno", "sugestao": "Caneca do JavaScript"},
+    {"id": 4, "nome": "Carla", "sugestao": "Fone de ouvido bluetooth"},
+    {"id": 5, "nome": "Diego", "sugestao": "Moletom da PUC Minas"},
+    {"id": 6, "nome": "Elisa", "sugestao": "Caixa de chocolates"}
+  ],
+  
+  "sorteio" : []
+
+}
